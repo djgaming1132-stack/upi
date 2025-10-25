@@ -1,0 +1,26 @@
+{
+    "combo1": {
+        "phone": "919917777953",
+        "password": "devansh1",
+        "random": "ab6c17e090c54870bf58a0a725779ada",
+        "signature": "49A84342326A898B0AE0028E690D9875"
+    },
+    "combo2": {
+        "phone": "919917777991",
+        "password": "devansh1",
+        "random": "61bab7f1976044188767a21b081f2911",
+        "signature": "65954BA794832548C7C09CC22B24DF91"
+    },
+    "combo3": {
+        "phone": "919917777992",
+        "password": "devansh1",
+        "random": "9040903d3bca4251b7be45902b4f8095",
+        "signature": "CF06CD2C18A1E23B3623910A111F8D65"
+    },
+    "combo4": {
+        "phone": "919917777993",
+        "password": "devansh1",
+        "random": "76d32914255649b8ba7ee2feb936cef0",
+        "signature": "6AA9DF25F0381A1D228938D7B77CBFD3"
+    }
+}
